@@ -165,11 +165,11 @@ main{min-height:calc(100vh - 110px)}
 .stamp .stamp-issuer{background:var(--stripe);color:var(--ct);margin:-14px -12px 4px;padding:9px 8px 7px}
 .chip{background:var(--stripe);color:var(--ct);border-radius:6px;padding:4px 12px;font-weight:500;min-width:11em;text-align:center}
 .data-row .small{margin-right:auto}
-.pair .seal{width:72px;height:72px}
+.pair .seal{width:80px;height:80px}
 .pair .seal b{font-size:1.15em}
 .seal b.long{font-size:1em;letter-spacing:0} .pair .seal b.long{font-size:.84em} .seal b.xlong{font-size:.78em;letter-spacing:0} .pair .seal b.xlong{font-size:.62em} .self-reported .muted{font-size:.8em}
 .pair .seal i{font-size:.62em;letter-spacing:.02em}
-.witness{color:#36587d;flex:none;width:98px;height:auto;transform:rotate(5deg);font-family:"Roboto Slab",serif;text-anchor:middle;overflow:visible}
+.witness{color:#36587d;flex:none;width:60px;align-self:flex-end;height:auto;transform:rotate(5deg);font-family:"Roboto Slab",serif;text-anchor:middle;overflow:visible}
 .witness text{fill:currentColor}
 .stamp-foot{order:5}
 .page-note{font-size:.72em;color:var(--muted);margin:auto 0 0;padding-top:12px}
@@ -197,9 +197,9 @@ main{min-height:calc(100vh - 110px)}
   .stamps{gap:14px 10px}
   .stamp{padding:10px 7px 8px;min-height:200px}
   .pair{gap:2px}
-  .pair .seal{width:62px;height:62px}
+  .pair .seal{width:68px;height:68px}
   .pair .seal small{font-size:.5em}
-  .witness{width:80px}
+  .witness{width:52px}
   .stamp .stamp-issuer{margin:-10px -7px 4px}
   .profile-form .row{grid-template-columns:1fr 56px}
   .profile-form .row > label:first-child{grid-column:1/-1;font-size:.85em;color:var(--muted)}
