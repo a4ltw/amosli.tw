@@ -244,5 +244,3 @@ details{margin-top:12px} summary{cursor:pointer}
 .stamp .stamp-issuer.long{background:linear-gradient(112deg,var(--cc) 0 91%,var(--ca) 91% 96%,var(--cc) 96%)}
 .stamp-foot .cat{display:inline-flex;align-items:center;gap:4px} .tag .cat-icon{margin-right:3px}
 .demo-note{margin:0 auto 12px;max-width:720px;padding:6px 14px;text-align:center;font-size:.86em;color:#fde68a}
-/* 三個印：上面兩個、下面一個三角形，稍微重疊，像真的蓋在一起 */
-.seals.trio{flex-wrap:wrap;row-gap:0} .trio .seal{width:66px;height:66px} .trio .witness{width:78px;margin-top:-9px}
