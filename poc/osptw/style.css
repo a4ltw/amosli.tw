@@ -249,3 +249,6 @@ details{margin-top:12px} summary{cursor:pointer}
 .list-view .tags{grid-area:k;display:flex;gap:5px;align-items:center;justify-content:flex-end} .tags .plane{width:26px;height:26px}
 .apply-form .checks{border:1px solid #d6d9e0;border-radius:8px;padding:8px 12px;margin:0;display:flex;flex-wrap:wrap;gap:6px 16px} .checks legend{font-size:.9em;padding:0 4px}
 .apply-form .checks label,.apply-form .check{display:flex;flex-direction:row;align-items:center;gap:6px} .apply-form .checks input,.apply-form .check input{width:auto}
+.seal small.when{margin-top:0}
+.seal b.src{font-size:.86em;letter-spacing:.02em} .pair .seal b.src{font-size:.74em}
+@media(max-width:720px){.pair .seal b.src{font-size:.6em;letter-spacing:0} .pair .seal i{font-size:.56em}}
