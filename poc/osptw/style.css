@@ -260,3 +260,12 @@ details{margin-top:12px} summary{cursor:pointer}
 .stamp.project.color-white::before{background:#fff} .stamp.project.color-cyan::before{background:linear-gradient(135deg,#a5ecea,#2bbcc0 55%,#93e4e2)} .stamp.project.color-gray::before{background:#dfe2e8}
 .stamp.project .stamp-issuer{margin:-6px -4px 4px;border-radius:5px}
 @media(max-width:720px){.stamp.project::before{inset:-2px 0} .stamp.project .stamp-issuer{margin:-4px 1px 4px}}
+
+/* 活動日期：像海關蓋的紅色日期戳 */
+.ink-date{order:3;align-self:center;color:#b3121a;font:700 1.12em/1 "Roboto Condensed","Arial Narrow",sans-serif;letter-spacing:.09em;word-spacing:.12em;white-space:nowrap;transform:rotate(-3deg);margin:2px 0}
+.color-gold .ink-date,.color-cyan .ink-date,.color-gray .ink-date{color:#9c0d14}
+/* 多了日期戳之後收緊留白，四枚印章才放得進一頁 */
+.stamp{gap:3px;padding-bottom:8px} .stamps{row-gap:12px}
+.stamp .stamp-issuer{padding:7px 8px 5px} .stamp-title{line-height:1.28} .stamp-role{line-height:1.35}
+.seal{width:78px;height:78px} .pair .seal{width:76px;height:76px}
+@media(max-width:720px){.stamp{padding-bottom:6px} .pair .seal{width:66px;height:66px}}
