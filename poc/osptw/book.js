@@ -12,15 +12,21 @@
   const inCommunity = el => !community || el.dataset.community === community;
   const matches = el => inCommunity(el) && (!filter || el.dataset.cat.split(' ').includes(filter));
 
-  function stampPage(items, no) {
+  // 護照分兩區：專案（波浪邊，像簽證）在前，活動（圓角方框，像入境章）在後
+  const SECTIONS = [
+    {name: '專案', head: () => 'PROJECTS · 專案', has: s => s.classList.contains('project')},
+    {name: '活動', head: years => `EVENTS · 活動 ${years}`, has: s => !s.classList.contains('project')},
+  ];
+
+  function stampPage(items, no, section) {
     const page = document.createElement('article');
     page.className = 'page page-visa';
     const years = [...new Set(items.map(s => s.dataset.year).filter(Boolean))];
     const label = years.length ? (years.length > 1 ? `${years[0]}–${years.at(-1)}` : years[0]) : '';
-    page.dataset.label = label || '印章';
+    page.dataset.label = !section ? '印章' : section.name === '活動' ? `活動 ${label}`.trim() : section.name;
     const head = document.createElement('div');
     head.className = 'page-head';
-    head.append(Object.assign(document.createElement('span'), {textContent: `STAMPS · 印章 ${label}`}),
+    head.append(Object.assign(document.createElement('span'), {textContent: section ? section.head(label) : 'STAMPS · 印章'}),
                 Object.assign(document.createElement('span'), {textContent: no}));
     const grid = document.createElement('div');
     grid.className = 'stamps';
@@ -41,7 +47,12 @@
     single = narrow.matches;
     const shown = stamps.filter(matches);
     pages = [cover, endpaper, idPage];
-    for (let i = 0; i < Math.max(shown.length, 1); i += PER_PAGE) pages.push(stampPage(shown.slice(i, i + PER_PAGE), i / PER_PAGE + 1));
+    let no = 0;
+    for (const section of SECTIONS) {
+      const items = shown.filter(section.has);
+      for (let i = 0; i < items.length; i += PER_PAGE) pages.push(stampPage(items.slice(i, i + PER_PAGE), ++no, section));
+    }
+    if (!no) pages.push(stampPage([], 1));
     if (!single && pages.length % 2 === 0) pages.push(blankPage());
     pages.push(backCover);
 
