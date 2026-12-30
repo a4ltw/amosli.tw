@@ -176,7 +176,7 @@ main{min-height:calc(100vh - 110px)}
 .badge{margin-top:18px;display:inline-flex;align-items:center;gap:8px;padding:6px 16px 6px 6px;border-radius:999px;background:var(--navy);color:#fff}
 .badge strong{background:#fff;color:var(--navy);border-radius:999px;min-width:34px;height:34px;padding:0 6px;display:flex;align-items:center;justify-content:center}
 .id-body .social-id{font-size:1.5em;line-height:1.25}
-.id-body .verified-as{font-weight:300;font-size:.9em}
+.id-body .verified-as,.id-body .self-reported{font-weight:300;font-size:.9em}
 .gh{width:15px;height:15px;vertical-align:-2px}
 .stamp-issuer{font-weight:800;letter-spacing:.08em;font-size:.95em}
 .stamp-title{font-size:.82em;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
