@@ -10,7 +10,7 @@
   const PER_PAGE = 4, TILT = [-3, 2, -1, 3];
   let leaves = [], pages = [], turned = 0, busy = false, filter = '', community = '', newestFirst = false, single = false;
   const inCommunity = el => !community || el.dataset.community === community;
-  const matches = el => inCommunity(el) && (!filter || el.dataset.cat === filter);
+  const matches = el => inCommunity(el) && (!filter || el.dataset.cat.split(' ').includes(filter));
 
   function stampPage(items, no) {
     const page = document.createElement('article');
@@ -198,7 +198,7 @@
   const typeButtons = [...document.querySelectorAll('.filters button')];
   function apply() {
     typeButtons.forEach(b => {
-      const n = stamps.filter(s => inCommunity(s) && (!b.dataset.filter || s.dataset.cat === b.dataset.filter)).length;
+      const n = stamps.filter(s => inCommunity(s) && (!b.dataset.filter || s.dataset.cat.split(' ').includes(b.dataset.filter))).length;
       $('.n', b).textContent = n;
       b.disabled = !n;
       if (!n && filter === b.dataset.filter) filter = '';

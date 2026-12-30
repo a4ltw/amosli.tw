@@ -150,7 +150,7 @@ main{min-height:calc(100vh - 110px)}
 .stamp-foot{margin-top:auto}
 .color-white{background:#fff;color:#0F1923}
 .color-gold{background:linear-gradient(135deg,#f7e3a1,#dcae3c 55%,#f3d98a);color:#3d2b00}
-.color-special{background:linear-gradient(135deg,#6450DC,#a3279b 60%,#CE0058);color:#fff}
+.color-cyan{background:linear-gradient(135deg,#a5ecea,#2bbcc0 55%,#93e4e2);color:#06363b}
 .color-gray{background:#dfe2e8;color:#434a57}
 /* checked 印：大字 OCF，小字 checked */
 .seals{display:flex;justify-content:center;gap:6px;order:4}
@@ -161,7 +161,6 @@ main{min-height:calc(100vh - 110px)}
 .seal.community{border:2px solid var(--ct);outline:2px solid var(--ca);border-radius:16px;transform:rotate(6deg);background:var(--stripe);color:var(--ct)}
 /* 印章上緣用社群代表色；印章底色仍代表類型（白＝參與、金＝貢獻…） */
 .stamp,.seal.community,.chip,.proof.full{--stripe:linear-gradient(112deg,var(--cc) 0 80%,var(--ca) 80% 88%,var(--cc) 88%)}
-.stamp{overflow:hidden}
 .stamp.color-white{border-color:var(--cc)}
 .stamp .stamp-issuer{background:var(--stripe);color:var(--ct);margin:-14px -12px 4px;padding:9px 8px 7px}
 .chip{background:var(--stripe);color:var(--ct);border-radius:6px;padding:4px 12px;font-weight:500;min-width:11em;text-align:center}
@@ -244,3 +243,9 @@ details{margin-top:12px} summary{cursor:pointer}
 .stamp .stamp-issuer.long{background:linear-gradient(112deg,var(--cc) 0 91%,var(--ca) 91% 96%,var(--cc) 96%)}
 .stamp-foot .cat{display:inline-flex;align-items:center;gap:4px} .tag .cat-icon{margin-right:3px}
 .demo-note{margin:0 auto 12px;max-width:720px;padding:6px 14px;text-align:center;font-size:.86em;color:#fde68a}
+.stamp .stamp-issuer{border-radius:11px 11px 0 0}
+.stamp .plane{position:absolute;top:-13px;right:-11px;width:44px;height:44px;transform:rotate(14deg);z-index:2}
+.stamp-foot .cats{display:inline-flex;gap:8px;white-space:nowrap} .stamp-foot{white-space:nowrap}
+.list-view .tags{grid-area:k;display:flex;gap:5px;align-items:center;justify-content:flex-end} .tags .plane{width:26px;height:26px}
+.apply-form .checks{border:1px solid #d6d9e0;border-radius:8px;padding:8px 12px;margin:0;display:flex;flex-wrap:wrap;gap:6px 16px} .checks legend{font-size:.9em;padding:0 4px}
+.apply-form .checks label,.apply-form .check{display:flex;flex-direction:row;align-items:center;gap:6px} .apply-form .checks input,.apply-form .check input{width:auto}
