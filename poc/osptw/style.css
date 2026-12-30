@@ -260,3 +260,8 @@ details{margin-top:12px} summary{cursor:pointer}
 .stamp.project.color-white::before{background:#fff} .stamp.project.color-cyan::before{background:linear-gradient(135deg,#a5ecea,#2bbcc0 55%,#93e4e2)} .stamp.project.color-gray::before{background:#dfe2e8}
 .stamp.project .stamp-issuer{margin:-6px -4px 4px;border-radius:5px}
 @media(max-width:720px){.stamp.project::before{inset:-2px 0} .stamp.project .stamp-issuer{margin:-4px 1px 4px}}
+
+/* 活動日期：右下角的紅色日期戳，微歪，不搶主角 */
+.ink-date{margin-left:auto;color:#b3121a;font:700 1.12em/1.3 "Roboto Condensed","Arial Narrow",sans-serif;letter-spacing:.05em;white-space:nowrap;transform:rotate(-5deg)}
+.color-gold .ink-date,.color-cyan .ink-date,.color-gray .ink-date{color:#9c0d14}
+@media(max-width:720px){.ink-date{font-size:1.02em;letter-spacing:.02em}}
