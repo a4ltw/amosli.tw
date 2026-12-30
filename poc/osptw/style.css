@@ -169,7 +169,7 @@ main{min-height:calc(100vh - 110px)}
 .pair .seal b{font-size:1.15em}
 .seal b.long{font-size:1em;letter-spacing:0} .pair .seal b.long{font-size:.84em} .seal b.xlong{font-size:.78em;letter-spacing:0} .pair .seal b.xlong{font-size:.62em} .self-reported .muted{font-size:.8em}
 .pair .seal i{font-size:.62em;letter-spacing:.02em}
-.witness{flex:none;width:98px;height:auto;transform:rotate(5deg);font-family:"Roboto Slab",serif;text-anchor:middle;overflow:visible}
+.witness{color:#36587d;flex:none;width:98px;height:auto;transform:rotate(5deg);font-family:"Roboto Slab",serif;text-anchor:middle;overflow:visible}
 .witness text{fill:currentColor}
 .stamp-foot{order:5}
 .page-note{font-size:.72em;color:var(--muted);margin:auto 0 0;padding-top:12px}
@@ -252,3 +252,4 @@ details{margin-top:12px} summary{cursor:pointer}
 .seal small.when{margin-top:0}
 .seal b.src{font-size:.86em;letter-spacing:.02em} .pair .seal b.src{font-size:.74em}
 @media(max-width:720px){.pair .seal b.src{font-size:.6em;letter-spacing:0} .pair .seal i{font-size:.56em}}
+.proof.there{color:#36587d;border-color:#8fa5bd}
